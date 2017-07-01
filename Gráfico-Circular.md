@@ -1,1 +1,1 @@
-El gráfico circular o de Pastel 
+![](https://github.com/johnspice/jplot-android/blob/master/imagenes/pastel2.png) 
