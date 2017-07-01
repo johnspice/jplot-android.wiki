@@ -1,0 +1,1 @@
+El gráfico circular o de Pastel 
