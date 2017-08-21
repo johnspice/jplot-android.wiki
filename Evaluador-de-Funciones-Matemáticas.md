@@ -49,5 +49,7 @@ crea un objeto MatFuncion
 
 ### Metodos Públicos de la clase MatFuncion
 
-* public  MatFuncion(String f) : es el constructor acepta una cadena String con la expresión matemática a evaluar 
-* public boolean CheckSintaxis();evaluated la sintaxis de la función pasada en el constructor retorna un true si la sintaxis es correcta y un false si la sintaxis tiene algun error. 
+* public  MatFuncion(String f): es el constructor acepta una cadena String con la expresión matemática a evaluar 
+* public boolean CheckSintaxis(): evalúa la sintaxis de la función pasada en el constructor retorna un true si la sintaxis es correcta y un false si la sintaxis tiene algun error. 
+* public void EvaluaEn(char var,double value): se llama a este método si hay variables en la expresión se pasa un Char(la variable) un double(el valor de la variable). puede llamarse a este método tantas veces como variables se tengan.  
+* public double Resultado(): devuelve(un double) el resultado de evaluar la expresión ya sustituidos los valores de la variable o de las variables. 
