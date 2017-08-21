@@ -8,6 +8,7 @@ crea un objeto MatFuncion
         MatFuncion fx=new MatFuncion("2+34-cos(0)+sqr(4)");
         double res;
         if(fx.CheckSintaxis()){
+        // este if es necesario ya que si la expresión esta mal podría provocar un bloqueo ANR.
             res=fx.Resultado();
             Toast.makeText(this,"resultado = "+res,Toast.LENGTH_LONG).show();
         }
